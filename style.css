@@ -1,0 +1,105 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f5f5;
+  padding: 20px;
+}
+
+img {
+  width: 100%;
+  max-width: 150px;
+}
+
+.bento-grid-container {
+  display: grid;
+  grid-template-columns: 1fr 2fr 1fr;
+  grid-template-rows: repeat(3, 200px);
+  gap: 10px;
+  max-width: 1000px;
+  margin-left: 35vh;
+  margin-right: 35vh;
+  margin-top: 3vh ;
+}
+
+.column-one {
+  grid-row: 1 / span 3;
+}
+
+.column-two {
+  grid-column: 2;
+  grid-row: span 2;
+}
+
+.column-three {
+  grid-column: 3;
+  grid-row: span 2;
+}
+
+.column-four {
+  grid-template-columns: 1fr 1fr;
+  grid-column: 1 span 2;
+}
+
+.box {
+  background: white;
+  padding: 15px;
+  border-radius: 8px;
+  text-align: center;
+  margin: 2vh;
+}
+
+.side-by-side {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.create {
+  padding: 4rem;
+  background-color: #fff4d6;
+}
+
+.content {
+  padding: 4rem;
+  background-color: #ffcb6b;
+}
+
+.media {
+  padding: 1rem;
+  background-color: #a18aff;
+  color: white;
+}
+
+.manage {
+  background-color: white;
+}
+
+.posting {
+  background-color: #ffe8a3;
+}
+
+.schedule {
+    padding: 5rem;
+    padding-right: 2rem;
+    padding-left: 3rem;
+    background-color: #dcd4ff;
+}
+
+.audience {
+  background-color: white;
+}
+
+.followers {
+  background-color: #a18aff;
+  color: white;
+  display: inline-block; 
+  padding: 8px 12px;      
+  border-radius: 6px;     
+}
+
+
